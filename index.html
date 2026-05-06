@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV | حامد الحربي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/feather-icons"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<button id="themeToggle">
+    <i data-feather="moon"></i>
+</button>
+
+<div class="container">
+
+    <!-- Header -->
+    <header class="header">
+        <img src="Personal-Pic.jpeg" alt="">
+        
+        <div>
+            <h1>حامد الحربي</h1>
+            <p class="job">Web Designer</p>
+
+            <div class="contact">
+                <span><i data-feather="mail"></i> hmonawer.ibrahim@gmail.com</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Layout -->
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="card">
+                <h3>المهارات</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Java</li>
+                    <li>SQL</li>
+                    <li>C++</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>التعليم</h3>
+                <p>بكالوريوس  تنقية المعلومات</p>
+            </div>
+
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <div class="card">
+                <h3>نبذة عني</h3>
+                <p>
+                    مصمم ويب طموح أعمل على تطوير مهاراتي بشكل مستمر،
+                    وأسعى لتقديم حلول رقمية احترافية تساعد الشركات على النمو.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>الهوايات</h3>
+
+                <div class="hobbies">
+                    <div><i data-feather="music"></i> موسيقى</div>
+                    <div><i data-feather="book"></i> قراءة</div>
+                    <div><i data-feather="map"></i> سفر</div>
+                </div>
+            </div>
+
+        </main>
+
+    </div>
+
+</div>
+
+<script>
+feather.replace();
+
+const btn = document.getElementById("themeToggle");
+
+btn.onclick = () => {
+    document.body.classList.toggle("dark");
+};
+</script>
+
+</body>
+</html>

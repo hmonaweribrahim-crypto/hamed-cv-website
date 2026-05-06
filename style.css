@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#e2e8f0;
+    --accent:#38bdf8;
+}
+
+body.dark{
+    --bg:#f8fafc;
+    --card:#ffffff;
+    --text:#0f172a;
+}
+
+body{
+    font-family:'Cairo', sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:0.3s;
+}
+
+/* Toggle */
+#themeToggle{
+    position:fixed;
+    top:20px;
+    left:20px;
+    background:var(--card);
+    border:none;
+    padding:10px;
+    border-radius:50%;
+    cursor:pointer;
+}
+
+/* Container */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* Header */
+.header{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:40px;
+}
+
+.header img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--accent);
+}
+
+.header h1{
+    font-size:28px;
+}
+
+.job{
+    color:var(--accent);
+    margin-top:5px;
+}
+
+/* Contact */
+.contact{
+    margin-top:10px;
+    font-size:14px;
+}
+
+/* Layout */
+.layout{
+    display:grid;
+    grid-template-columns:250px 1fr;
+    gap:20px;
+}
+
+@media(max-width:768px){
+    .layout{
+        grid-template-columns:1fr;
+    }
+}
+
+/* Cards */
+.card{
+    background:var(--card);
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Titles */
+.card h3{
+    margin-bottom:10px;
+    color:var(--accent);
+}
+
+/* Lists */
+ul{
+    list-style:none;
+}
+
+ul li{
+    padding:6px 0;
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+/* Hobbies */
+.hobbies{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.hobbies div{
+    display:flex;
+    gap:6px;
+    align-items:center;
+    background:rgba(255,255,255,0.05);
+    padding:8px 12px;
+    border-radius:8px;
+}
